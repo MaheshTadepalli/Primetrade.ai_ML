@@ -1,0 +1,7 @@
+2026-05-21 11:03:28,882 INFO Job start
+2026-05-21 11:03:28,883 INFO Config loaded and validated: seed=42 window=5 version=v1
+2026-05-21 11:03:28,920 INFO Dataset loaded and validated: rows=10000 columns=['timestamp', 'open', 'high', 'low', 'close', 'volume_btc', 'volume_usd']
+2026-05-21 11:03:28,920 INFO Computing rolling mean: window=5 min_periods=5
+2026-05-21 11:03:28,920 INFO Generating binary signal from close > rolling_mean
+2026-05-21 11:03:28,921 INFO Metrics summary: {'version': 'v1', 'rows_processed': 10000, 'metric': 'signal_rate', 'value': 0.4991, 'latency_ms': 40, 'seed': 42, 'status': 'success'}
+2026-05-21 11:03:28,922 INFO Job end: status=success
